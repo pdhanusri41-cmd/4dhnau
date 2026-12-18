@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC College of Technology</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">ABC College</h2>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#faculty">Faculty</a></li>
+                <li><a href="#admission">Admission</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" id="menuBtn"
+                aria-label="Toggle navigation">☰</button>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Welcome to ABC College of Technology</h1>
+            <p>Knowledge is Power | Education for a Better Future</p>
+            <a href="#courses" class="btn">Explore Courses</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <h2>About Our College</h2>
+        <p class="about-text">
+            ABC College of Technology is dedicated to providing
+            quality education, practical knowledge and career
+            opportunities for students. We encourage innovation,
+            creativity and academic excellence.
+        </p>
+
+        <div class="stats">
+            <div><h3>25+</h3><p>Courses</p></div>
+            <div><h3>100+</h3><p>Faculty Members</p></div>
+            <div><h3>5000+</h3><p>Students</p></div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="section courses" id="courses">
+        <h2>Our Courses</h2>
+
+        <div class="course-container">
+
+            <div class="course-card">
+                <div class="course-icon">💻</div>
+                <h3>Computer Science</h3>
+                <p>Learn programming, software development
+                and computer technologies.</p>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">📊</div>
+                <h3>Data Science</h3>
+                <p>Explore data analysis, statistics and
+                machine learning.</p>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">⚙️</div>
+                <h3>Mechanical Engineering</h3>
+                <p>Study machines, design and engineering
+                applications.</p>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">🔌</div>
+                <h3>Electronics</h3>
+                <p>Learn circuits, electronics and
+                communication systems.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Faculty Section -->
+    <section class="section" id="faculty">
+        <h2>Our Faculty</h2>
+
+        <div class="faculty-container">
+            <div class="faculty-card">
+                <div class="faculty-icon">👩‍🏫</div>
+                <h3>Dr. Priya</h3>
+                <p>Computer Science Professor</p>
+            </div>
+
+            <div class="faculty-card">
+                <div class="faculty-icon">👨‍🏫</div>
+                <h3>Mr. Kumar</h3>
+                <p>Data Science Professor</p>
+            </div>
+
+            <div class="faculty-card">
+                <div class="faculty-icon">👩‍🏫</div>
+                <h3>Dr. Anitha</h3>
+                <p>Engineering Professor</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admission Section -->
+    <section class="section admission" id="admission">
+        <h2>Student Admission Form</h2>
+
+        <form id="admissionForm">
+            <input type="text" id="studentName"
+                placeholder="Enter Your Name" required>
+
+            <input type="email" id="email"
+                placeholder="Enter Your Email" required>
+
+            <input type="tel" id="phone"
+                placeholder="Enter Phone Number"
+                pattern="[0-9]{10}" required>
+
+            <select id="course" required>
+                <option value="">Select Your Course</option>
+                <option>Computer Science</option>
+                <option>Data Science</option>
+                <option>Mechanical Engineering</option>
+                <option>Electronics</option>
+            </select>
+
+            <textarea id="message"
+                placeholder="Why do you want to join our college?"
+                rows="4"></textarea>
+
+            <button type="submit" class="btn">Submit Application</button>
+        </form>
+
+        <p id="formMessage" role="status"></p>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>📍 College Road, Chennai, Tamil Nadu</p>
+        <p>📧 abccollege@example.com</p>
+        <p>📞 +91 9876543210</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 ABC College of Technology.
+        All Rights Reserved.</p>
+        <p>Designed using HTML, CSS and JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
